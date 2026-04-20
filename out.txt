@@ -1,0 +1,19 @@
+200 
+         
+
+         
+
+         
+
+         
+
+         
+
+         
+
+         
+
+         
+
+         
+{"id":"gen-1776688418-r0Ec9eKHfWr7onwpIggC","object":"chat.completion","created":1776688418,"model":"nvidia/nemotron-nano-12b-v2-vl:free","provider":"Nvidia","system_fingerprint":null,"choices":[{"index":0,"logprobs":null,"finish_reason":"stop","native_finish_reason":"stop","message":{"role":"assistant","content":"Hello! How can I assist you today?","refusal":null,"reasoning":"Okay, the user just said \"hi\". That's pretty casual. I should respond in a friendly and welcoming way. Let's keep it simple and open-ended so they feel comfortable to ask questions or share what's on their mind. Maybe something like, \"Hello! How can I assist you today?\" That should work.\n","reasoning_details":[{"type":"reasoning.text","text":"Okay, the user just said \"hi\". That's pretty casual. I should respond in a friendly and welcoming way. Let's keep it simple and open-ended so they feel comfortable to ask questions or share what's on their mind. Maybe something like, \"Hello! How can I assist you today?\" That should work.\n","format":"unknown","index":0}]}}],"usage":{"prompt_tokens":14,"completion_tokens":78,"total_tokens":92,"cost":0,"is_byok":false,"prompt_tokens_details":{"cached_tokens":0,"cache_write_tokens":0,"audio_tokens":0,"video_tokens":0},"cost_details":{"upstream_inference_cost":0,"upstream_inference_prompt_cost":0,"upstream_inference_completions_cost":0},"completion_tokens_details":{"reasoning_tokens":73,"image_tokens":0,"audio_tokens":0}}}
